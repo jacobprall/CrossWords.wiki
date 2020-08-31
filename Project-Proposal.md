@@ -5,6 +5,7 @@ The game presents the user with a timer, score, clue and blank spaces. If the us
 
 As the game goes on, the clues become more difficult and worth more points. The objective is to score as many points as possible in the given time.
 
+Bonus:
 The user's score is persisted and their progress is tracked. Their stats can be viewed by others.
 
 ## Functionality MVP 
@@ -13,6 +14,8 @@ The user's score is persisted and their progress is tracked. Their stats can be 
 3. Generate next word and clue dynamically, given previous word entered
 4. Timer and Score functionality
 5. Database that responds dynamically to difficulty settings as game progress
+
+Bonus:
 6. Shareable user stats
 
 ## Technologies and Technical Challenges 
