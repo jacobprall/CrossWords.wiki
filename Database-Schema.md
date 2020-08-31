@@ -4,9 +4,11 @@
     "fdsafdasfasf": {
       "id": "fdsafdasfasf",
       "user": "ObjectId('afjkdlsalfs')",
-      "words": ["ObjectId('fdsajf898')", "ObjectId('fdkaslfdsaj')"],
+      "wordsSent": ["ObjectId('fdsajf898')", "ObjectId('fdkaslfdsaj')"],
+      "wordsGuessed": ["banana", "mountain"],
       "score": 150,
-      "createdAt": 1532423233
+      "createdAt": 1598900908,
+      "updatedAt": 1598900909
     }
   },
   "words": {
