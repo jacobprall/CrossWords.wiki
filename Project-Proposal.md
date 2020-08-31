@@ -1,5 +1,5 @@
 ## Background and Overview
-Words on Words is a single-player word-based game designed and implemented using MongoDB, Express, React and Node.
+AcrossWords is a single-player word-based game designed and implemented using MongoDB, Express, React and Node.
 
 The game presents the user with a timer, score, clue and blank spaces. If the user answers the clue correctly, they receive points and a new word is generated. If they answer incorrectly, the timer is docked and a new word is still dynamically generated based on letters of the given input. 
 
