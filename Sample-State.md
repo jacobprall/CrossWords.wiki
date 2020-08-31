@@ -21,8 +21,8 @@ session: {
    user: {
     id: "string", 
     username: "tester", 
-    iat: number, exp: 
-    number
+    iat: number,
+    exp: number
    }
 }
 ```
