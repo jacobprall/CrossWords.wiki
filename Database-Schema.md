@@ -1,12 +1,14 @@
 ``` javascript
 {
-  game: {
-    id: 'fdsafdasfasf'
-    user: ObjectId['afjkdlsalfs']
-    words: [
-      ObjectId['fdsfjdslkf'],
-      ObjectId['fdkaslfdsaj]
-    ]
+  games: {
+   'fdsafdasfasf': {
+      id: 'fdsafdasfasf',
+      user: ObjectId['afjkdlsalfs'],
+      words: [
+        ObjectId['fdsfjdslkf'],
+        ObjectId['fdkaslfdsaj]
+      ],
+     }
   }
 
   clues: {
