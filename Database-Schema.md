@@ -29,7 +29,7 @@
       "answer": "pizza",
       "clue": "Famous Italian cuisine",
       "difficulty": 1,
-      "length": 5
+      "len": 5
     }
   },
   "users": {
