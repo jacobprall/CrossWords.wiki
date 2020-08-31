@@ -8,10 +8,10 @@
 5. Database that responds dynamically to difficulty settings as game progress
 
 ## Technologies and Technical Challenges 
-MongoDB
-Express
-Node
-React/Redux
+- MongoDB
+- Express
+- Node
+- React/Redux
 
 ## Group Members and Work Breakdown
 ### 8/29 - 8/30
