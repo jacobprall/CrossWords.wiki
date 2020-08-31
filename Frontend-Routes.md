@@ -1,4 +1,4 @@
-* ## Frontend Routes
+## Frontend Routes
   * /
     * Components Rendered
       * Splash Page Component
