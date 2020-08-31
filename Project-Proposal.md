@@ -14,38 +14,42 @@ Node
 React/Redux
 
 ## Group Members and Work Breakdown
-8/29 - 8/30
+### 8/29 - 8/30
 - Jacob
 - Phil
 - Aatef
 - Tim
 - Nick
 
-8/31
+### 8/31
 - Jacob
 - Phil
 - Aatef
 - Tim
 - Nick
-9/1
+
+### 9/1
 - Jacob
 - Phil
 - Aatef
 - Tim
 - Nick
-9/2
+
+### 9/2
 - Jacob
 - Phil
 - Aatef
 - Tim
 - Nick
-9/3
+
+### 9/3
 - Jacob
 - Phil
 - Aatef
 - Tim
 - Nick
-9/4
+
+### 9/4
 - Jacob
 - Phil
 - Aatef
