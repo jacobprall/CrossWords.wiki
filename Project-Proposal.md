@@ -9,6 +9,7 @@
 
 ## Technologies and Technical Challenges 
 - MongoDB
+  --
 - Express
 - Node
 - React/Redux
