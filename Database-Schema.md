@@ -8,10 +8,11 @@
         ObjectId['fdsfjdslkf'],
         ObjectId['fdkaslfdsaj]
       ],
+      score: 150
      }
   }
 
-  clues: {
+  words: {
     id: 'fdsajf898
     answer: 'pizza',
     clue: 'Famous Italian cuisine',
