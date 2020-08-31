@@ -8,7 +8,8 @@
         ObjectId['fdsfjdslkf'],
         ObjectId['fdkaslfdsaj]
       ],
-      score: 150
+      score: 150,
+      createdAt: timestamp
      }
   }
 
