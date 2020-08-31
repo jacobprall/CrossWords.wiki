@@ -11,15 +11,8 @@ game: {
             "town": false
            }
   prevAnswerDisplay: ["fish", "golf"]
-  }
-  modal: {
-    component: [],
-    formType: [],
-    account: [],
-    goal: [],
-    transaction: []
-  }
 },
+
 errors: {
   session: ["Incorrect username or password"]
 },
