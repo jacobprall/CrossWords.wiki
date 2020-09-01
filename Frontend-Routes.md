@@ -1,5 +1,5 @@
 ## Frontend Routes
-     * /
+   * "/"
        * Components Rendered
         * Splash Page Component
           * nav_bar component
