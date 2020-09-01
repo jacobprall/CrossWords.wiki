@@ -26,10 +26,16 @@
   "words": {
     "fdsajf898": {
       "id": "fdsajf898",
-      "answer": "pizza",
+      "answer": "PIZZA",
       "clue": "Famous Italian cuisine",
       "difficulty": 1,
-      "len": 5
+      "len": 5,
+      "_first3": "PIZ",
+      "_first2": "PI",
+      "_first1": "P",
+      "_last3": "ZZA",
+      "_last2": "ZA",
+      "_last1": "A"
     }
   },
   "users": {
