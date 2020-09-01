@@ -30,12 +30,8 @@
       "clue": "Famous Italian cuisine",
       "difficulty": 1,
       "len": 5,
-      "_first3": "PIZ",
-      "_first2": "PI",
-      "_first1": "P",
-      "_last3": "ZZA",
-      "_last2": "ZA",
-      "_last1": "A"
+      "prefixes": ["PIZ","PI","P"],
+      "suffixes": ["ZZA","ZZ","Z"]
     }
   },
   "users": {
