@@ -16,6 +16,7 @@
     "43kj2l4k3jl": {
       "id": "43kj2l4k3jl",
       "game": "ObjectId('ffdsafdasfas')",
+      "guessedWord": "BANANR",
       "guessIndex": 0,
       "word": "ObjectId('fdsajf898')",
       "correct": false,
