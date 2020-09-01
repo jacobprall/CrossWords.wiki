@@ -40,9 +40,9 @@ Bonus:
 - Nick
 
 ### 8/31
-- Jacob: User Auth, structuring back end
-- Phil: Create sample database, structuring back end
-- Aatef: Styling home page and login/signup
+- Jacob: User Auth, structuring backend
+- Phil: Structuring backend
+- Aatef: Styling Navbar and login/signup
 - Tim: Creating database seeds
 - Nick: Core game logic
 
@@ -68,6 +68,20 @@ Bonus:
 - Nick: Frontend
 
 ### 9/4
+- Jacob: Frontend
+- Phil: Backend
+- Aatef: Frontend
+- Tim: Backend
+- Nick: Frontend
+
+### 9/5
+- Jacob: Frontend
+- Phil: Backend
+- Aatef: Frontend
+- Tim: Backend
+- Nick: Frontend
+
+### 9/6
 - Jacob: Frontend
 - Phil: Backend
 - Aatef: Frontend
