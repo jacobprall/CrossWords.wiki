@@ -7,6 +7,7 @@
       "wordsSent": ["ObjectId('fdsajf898')", "ObjectId('fdkaslfdsaj')"],
       "wordsGuessed": ["banana", "mountain"],
       "score": 150,
+      "timer": "2020-09-01T18:31:58.350+00:00",
       "createdAt": "2020-08-31T18:31:58.350+00:00",
       "updatedAt": "2020-08-31T18:31:58.349+00:00",
       "guesses": ["ObjectId('43kj2l4k3jl')"]
