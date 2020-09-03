@@ -47,18 +47,18 @@ Bonus:
 - Nick: Core game logic
 
 ### 9/1
-- Jacob: Frontend
-- Phil: Backend
+- Jacob: Structure backend routes
+- Phil: Structure backend routes
 - Aatef: Frontend
-- Tim: Backend
-- Nick: Frontend
+- Tim: Database logic
+- Nick: Structure backend routes
 
 ### 9/2
-- Jacob: Frontend
-- Phil: Backend
+- Jacob: Structure backend routes
+- Phil: Structure backend routes
 - Aatef: Frontend
-- Tim: Backend
-- Nick: Frontend
+- Tim: Frontend routing
+- Nick: Backend game logic
 
 ### 9/3
 - Jacob: Frontend
