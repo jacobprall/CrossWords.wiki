@@ -3,7 +3,7 @@
   "entities": {
     "game": {
       "timeRemaining": 30,
-      "timeElapsed": 35
+      "timeElapsed": 35,
       "score": 50,
       "clue": "What has four legs and barks?",
       "guess": "DATABASE",
