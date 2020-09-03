@@ -2,7 +2,7 @@
 {
   "entities": {
     "activeGame": {
-      "_id": JFGASF79373,
+      "_id": "JFGASF79373",
       "timeRemaining": 30,
       "timeElapsed": 35,
       "score": 50,
@@ -16,9 +16,9 @@
     "savedGames": {
        "gamesArray": [
             { 
-              _id: 1G8HY493E839,
-              user: FEI4930FJ3,
-              wordsGuessed: [""]
+              "_id": "1G8HY493E839",
+              "user": "FEI4930FJ3",
+              "wordsGuessed": [""]
                
             }
         [
