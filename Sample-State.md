@@ -24,16 +24,16 @@
         [
       },
     },
-    "errors": {
-      "session": ["Incorrect username or password"]
+  "errors": {
+    "session": ["Incorrect username or password"]
     },
-    "session": {
-      "isAuthenticated": true,
-      "user": {
-        "id": "string",
-        "username": "tester",
-        "iat": 153432842343,
-        "exp": 235325432523
+  "session": {
+    "isAuthenticated": true,
+    "user": {
+      "id": "string",
+      "username": "tester",
+      "iat": 153432842343,
+      "exp": 235325432523
     }
 }
 
