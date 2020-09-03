@@ -2,29 +2,20 @@
 {
   "entities": {
     "game": {
-      "timerEnd": 153432842343,
-      "score": 35,
+      "timeRemaining": 30,
+      "timeElapsed": 35
+      "score": 50,
       "clue": "What has four legs and barks?",
-      "answer": "dog",
-      "guess": "cat",
-      "prevAnswerDB": {
-        "fish": true,
-        "town": false
+      "guess": "DATABASE",
+      "guessedWords": ["FISH", "SHEBANG"],
+      "cluesReceived": ["SWIMS IN SCHOOL", "PARTY TIME"],
+      "wordsReceived": ["FISH", "SHINDIG"]
       },
-      "prevAnswerDisplay": ["fish", "golf"]
-    },
-    "words": {
-      "12": {
-        "id": 12,
-        "clue": "Famouse Italian Cuisine",
-        "difficulty": 23,
-        "length": 5
-      }
-    },
-    "guesses": {
-      "12": {
-        "id": 12,
-        "guess": "CAT"
+    "savedGames": {
+       "gamesArray": [
+          { gameObj:
+          }
+        [
       }
     },
     "errors": {
