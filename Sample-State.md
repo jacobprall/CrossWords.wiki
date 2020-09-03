@@ -1,7 +1,7 @@
 ```json
 {
   "entities": {
-    "game": {
+    "activeGame": {
       "timeRemaining": 30,
       "timeElapsed": 35,
       "score": 50,
