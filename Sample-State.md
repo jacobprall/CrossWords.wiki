@@ -22,7 +22,7 @@
                
             }
         [
-      }
+      },
     },
     "errors": {
       "session": ["Incorrect username or password"]
