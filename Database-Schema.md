@@ -29,7 +29,7 @@
     "username": "tester",
     "email": "demo@email.com",
     "password": "$2a$10$u9RSgEgCVNvJzeaKxemmnerNLY.2Iw7uVScnH9mJ7/uuQG5x/N/kG",
-    "games": ["ObjectId(fjaei73947fdj)"]
+    "games": ["ObjectId(fjaei73947fdj)"],
     "createdAt": "2020-08-31T18:31:58.349+00:00",
     "updatedAt": "2020-08-31T18:31:58.349+00:00"
   }
