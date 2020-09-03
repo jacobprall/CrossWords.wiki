@@ -1,1 +1,5 @@
-Welcome to the CrossWords wiki!
+Project Proposal
+Database Schema
+Frontend Routes
+Backend Routes
+
