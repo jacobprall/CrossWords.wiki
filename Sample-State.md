@@ -17,11 +17,10 @@
        "gamesArray": [
             { 
               _id: 1G8HY493E839,
-              user: FEI4930FJ3
+              user: FEI4930FJ3,
               wordsGuessed: [""]
                
             }
-          }
         [
       }
     },
