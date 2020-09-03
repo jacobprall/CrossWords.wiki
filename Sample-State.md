@@ -21,7 +21,7 @@
               "wordsGuessed": [""]
                
             }
-        [
+        ]
       },
     },
   "errors": {
